@@ -1,0 +1,31 @@
+# Pliki pośrednie - zawsze generowane na nowo
+.tmp/
+
+# Zmienne środowiskowe i sekrety
+.env
+
+# Google OAuth
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System
+.DS_Store
+Thumbs.db
